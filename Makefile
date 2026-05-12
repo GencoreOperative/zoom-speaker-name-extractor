@@ -1,4 +1,4 @@
-IMAGE := speaker-extractor
+IMAGE := gencore/zoom-speaker-name-extractor
 
 .PHONY: build run run-short
 

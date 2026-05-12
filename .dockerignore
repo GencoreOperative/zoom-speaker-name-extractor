@@ -1,0 +1,5 @@
+*.mp4
+tests/fixtures/
+__pycache__/
+tests/__pycache__/
+*.pyc

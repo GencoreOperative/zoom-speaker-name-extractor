@@ -1,0 +1,13 @@
+The goal of this project is to create a simple, compact, standalone utility that will extract the speaker name from a recording of a meeting.
+
+When a Zoom meeting is recorded, and the view is set into speaker mode, the name of the speaker appears in the bottom left of the screen.
+
+We can extract the list of all speakers from a video, and use this as additional context for work flows that process meeting transcripts.
+
+Project requirements:
+- Standalone: Packaged into a Docker container that takes the video as STDIN and the name list on STDOUT
+- Compact: Ideally using some sort of frame by frame OCR
+- Simple: Video on, names + timestamps out
+
+Output format:
+<timestamp HH:MM:SS> <speaker name>
